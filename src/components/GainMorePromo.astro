@@ -1,0 +1,85 @@
+---
+const href = "https://gainmore.ai";
+---
+
+<aside class="gainmore-promo not-content" aria-label="GainMore AI">
+  <p class="name">GainMore AI</p>
+  <p>
+    GainMore 帮你统一管理资产、负债、周期性支出、目标与笔记，看清财富全貌。借助数据洞察与 AI 助手，助你善用资源，增长财富，获得更多。<br />不连接银行，没有广告，决策始终由你掌握。
+  </p>
+  <a href={href} target="_blank" rel="noopener noreferrer">免费开始</a>
+</aside>
+
+<style>
+  .gainmore-promo {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 45rem;
+    margin: 2rem auto;
+    padding: 1.5rem 2rem;
+    text-align: center !important;
+    border-radius: 28px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 0.72);
+  }
+
+  .gainmore-promo p {
+    margin: 0 auto !important;
+    text-align: center !important;
+  }
+
+  .gainmore-promo .name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: inherit;
+  }
+
+  .gainmore-promo p:not(.name) {
+    max-width: 38rem;
+    margin-top: 0 !important;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333336;
+  }
+
+  .gainmore-promo a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0 !important;
+    padding: 0.7rem 1.6rem;
+    border-radius: 999px;
+    background: #0066cc;
+    color: #fff !important;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: none !important;
+    border: none !important;
+  }
+
+  .gainmore-promo a:hover {
+    background: #0077ed;
+  }
+
+  :global(html[data-theme="dark"]) .gainmore-promo {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: rgba(28, 28, 30, 0.75);
+  }
+
+  :global(html[data-theme="dark"]) .gainmore-promo p:not(.name) {
+    color: #d2d2d7;
+  }
+
+  @media (max-width: 50rem) {
+    .gainmore-promo {
+      padding: 1.5rem 1.25rem;
+      border-radius: 20px;
+    }
+  }
+</style>

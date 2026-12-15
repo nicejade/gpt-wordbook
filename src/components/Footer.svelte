@@ -27,9 +27,15 @@
   ]
 
   const currentYear = new Date().getFullYear();
+
+  export let isWordPage = false;
 </script>
 
-<footer class="custom-footer w-full flex flex-col justify-center items-center mt-16! not-prose not-content" aria-label="网站页脚">
+<footer
+  class="custom-footer w-full flex flex-col justify-center items-center mt-16! not-prose not-content"
+  style={isWordPage ? 'margin-top: 1.5rem !important' : undefined}
+  aria-label="网站页脚"
+>
   <div class="rounded-[2rem] max-w-[60rem] mx-auto border border-white/[0.08] bg-white/[0.02] backdrop-blur-md [:root[data-theme='light']_&]:bg-black/[0.01] [:root[data-theme='light']_&]:border-black/[0.04]">
     <div class="px-6 sm:px-10 py-8">
       <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">          

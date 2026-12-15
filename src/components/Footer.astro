@@ -1,6 +1,9 @@
 ---
 import type { Props } from '@astrojs/starlight/props';
 import FooterSvelte from './Footer.svelte';
+
+const { url } = Astro;
+const isWordPage = url.pathname.includes('/words/') && !url.pathname.includes('/words-index/');
 ---
 
-<FooterSvelte client:visible />
+<FooterSvelte client:visible isWordPage={isWordPage} />

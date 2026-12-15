@@ -1,5 +1,6 @@
 ---
 import WordActions from './WordActions.svelte';
+import GainMorePromo from './GainMorePromo.astro';
 import '@astrojs/starlight/style/markdown.css';
 
 const { url } = Astro;
@@ -12,6 +13,7 @@ const isWordPage = url.pathname.includes('/words/') && !url.pathname.includes('/
     <slot />
   </div>
   {isWordPage && <WordActions client:load />}
+  {isWordPage && <GainMorePromo />}
 </div>
 
 <style is:global>
