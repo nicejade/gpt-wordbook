@@ -1,0 +1,1 @@
+import{t as c}from"./attributes.BVEhXgIt.js";import{q as a}from"./render.KexbaOHF.js";function _(s,f,r,i,p,l){var e=s.__className;if(a||e!==r||e===void 0){var t=c(r,i);(!a||t!==s.getAttribute("class"))&&(t==null?s.removeAttribute("class"):s.className=t),s.__className=r}return l}export{_ as s};
